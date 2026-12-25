@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StudiareGratis - Strumenti di studio gratuiti</title>
+<meta name="description" content="Catalogo di strumenti di studio gratuiti da confrontare con le app a pagamento. Studia senza abbonamenti.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <h1>StudiareGratis</h1>
+    <p class="subtitle">Strumenti di studio gratuiti da confrontare con le app a pagamento. Studia senza abbonamenti.</p>
+    <p class="byline">Per Matthias Dantone - Istituto Tecnico Buonarroti, Trento</p>
+  </div>
+</header>
+
+<main class="container">
+  <section class="search-filter">
+    <input type="search" id="search" placeholder="Cerca uno strumento..." aria-label="Cerca">
+    <div class="filters">
+      <select id="filter-subject"><option value="">Tutte le materie</option></select>
+      <select id="filter-type"><option value="">Tutti i tipi</option></select>
+      <select id="filter-price"><option value="">Tutti i prezzi</option>
+        <option value="free">Gratis</option>
+        <option value="freemium">Gratis con limiti</option>
+        <option value="paid">A pagamento</option>
+      </select>
+      <select id="filter-platform"><option value="">Tutte le piattaforme</option></select>
+    </div>
+    <p id="count" class="count"></p>
+  </section>
+
+  <section id="catalog" class="catalog"></section>
+
+  <section class="compare-section">
+    <h2>Confronto diretto</h2>
+    <p>Scegli uno strumento gratuito e uno a pagamento per vederli fianco a fianco.</p>
+    <div class="compare-picks">
+      <label>Gratuito: <select id="pick-free"></select></label>
+      <label>A pagamento: <select id="pick-paid"></select></label>
+    </div>
+    <div id="compare-result" class="compare-result"></div>
+  </section>
+
+  <section class="savings-section">
+    <h2>Quanto risparmi in un anno</h2>
+    <p>Seleziona le app a pagamento che usi (o inserisci una cifra mensile) per vedere il risparmio annuale passando ai gratuiti.</p>
+    <div id="savings-list" class="savings-list"></div>
+    <div class="savings-manual">
+      <label>Oppure inserisci una spesa mensile (€): <input type="number" id="manual-monthly" min="0" step="0.5" value="0"></label>
+    </div>
+    <div id="savings-result" class="savings-result"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Prezzi indicativi, controllati il <span id="checked-date"></span>. I prezzi possono cambiare.</p>
+    <p>Nessun abbonamento richiesto per usare gli strumenti gratuiti elencati.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="compare.js"></script>
+<script src="savings.js"></script>
+</body>
+</html>
